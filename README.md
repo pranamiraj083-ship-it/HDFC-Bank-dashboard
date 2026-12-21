@@ -193,9 +193,7 @@ Figures are for 2023–2025 with no slicers applied.
 ├── data/          (seven CSV files)
 └── screenshots/   (three dashboard images)
 ```
-Author
+## Author
 
-[rajkumar] Aspiring Data Analyst | Power BI, DAX, Power Query
-
-GitHub: pranamiraj083-ship-it
-Project repository: HDFC-Bank-dashboard
+- GitHub: [pranamiraj083-ship-it](https://github.com/pranamiraj083-ship-it)
+- Project Repository: [HDFC-Bank-dashboard](https://github.com/pranamiraj083-ship-it/HDFC-Bank-dashboard)
