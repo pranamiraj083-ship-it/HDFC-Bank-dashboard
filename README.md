@@ -4,6 +4,9 @@ A three-page interactive Power BI report that analyses **deposits against target
 
 > This is a learning and portfolio project. It is not affiliated with or endorsed by HDFC Bank, and its figures should not be read as the bank's actual results.
 
+# project link 
+- Large project file (Google Drive): [Download](https://drive.google.com/file/d/1pc8NhkboI20yOIOC7awlXCfYKKwjzLsD/view?usp=sharing)
+
 ## Contents
 
 - [Business questions](#business-questions)
