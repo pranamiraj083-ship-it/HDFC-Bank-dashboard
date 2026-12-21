@@ -148,7 +148,7 @@ Data As On = "Data as on: " & FORMAT ( MAX ( DimDate[Date] ), "dd MMM yyyy" )
 
 ### 3. Branch Performance
 
-![Branch Performance dashboard](screenshots/03-branch-performance.png)
+![Branch Performance dashboard](screen_shots/branch-performance.png)
 
 - **KPI cards:** total branches, average transaction value, total transactions, best performing branch.
 - **Slicers:** year, region, zone, city, quarter, branch.
