@@ -140,7 +140,7 @@ Data As On = "Data as on: " & FORMAT ( MAX ( DimDate[Date] ), "dd MMM yyyy" )
 
 ### 2. Loan Portfolio
 
-![Loan Portfolio dashboard](screenshots/02-loan-portfolio.png)
+![Loan Portfolio dashboard](screen_shots/loan-portfolio.png)
 
 - **KPI cards:** total loan book, active loans, EMI collection, total repayments.
 - **Slicers:** zone, region, quarter, product, branch, year.
