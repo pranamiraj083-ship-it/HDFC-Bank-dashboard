@@ -197,3 +197,6 @@ Figures are for 2023–2025 with no slicers applied.
 
 - GitHub: [pranamiraj083-ship-it](https://github.com/pranamiraj083-ship-it)
 - Project Repository: [HDFC-Bank-dashboard](https://github.com/pranamiraj083-ship-it/HDFC-Bank-dashboard)
+- 
+# project link 
+- Large project file (Google Drive): [Download](https://drive.google.com/file/d/1pc8NhkboI20yOIOC7awlXCfYKKwjzLsD/view?usp=sharing)
