@@ -132,7 +132,7 @@ Data As On = "Data as on: " & FORMAT ( MAX ( DimDate[Date] ), "dd MMM yyyy" )
 
 ### 1. Deposits vs Targets
 
-![Deposits vs Targets dashboard](screen shots/Screenshot 2026-12-21 112555.png)
+![Deposits vs Targets dashboard](screen_shots/Screenshot 2026-12-21 112555.png)
 
 - **KPI cards:** total deposits, deposit target, achievement %, year-on-year growth %.
 - **Slicers:** financial year, quarter, month, region, branch, product, zone.
